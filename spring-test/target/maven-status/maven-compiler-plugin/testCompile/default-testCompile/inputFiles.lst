@@ -1,0 +1,6 @@
+/Users/maxingfang/IdeaProjects/github/spring-simple/spring-test/src/test/java/org/springframework/test/aop/JdkProxyTest.java
+/Users/maxingfang/IdeaProjects/github/spring-simple/spring-test/src/test/java/org/springframework/test/ioc/ApplicationContextTest.java
+/Users/maxingfang/IdeaProjects/github/spring-simple/spring-test/src/test/java/org/springframework/test/aop/CglibProxyTest.java
+/Users/maxingfang/IdeaProjects/github/spring-simple/spring-test/src/test/java/org/springframework/test/ioc/IocContainerTest.java
+/Users/maxingfang/IdeaProjects/github/spring-simple/spring-test/src/test/java/org/springframework/test/tx/TransactionTest.java
+/Users/maxingfang/IdeaProjects/github/spring-simple/spring-test/src/test/java/org/springframework/test/ioc/CircularDependencyTest.java
